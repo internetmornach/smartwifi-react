@@ -1,0 +1,5 @@
+{
+  "name": "SmartWiFi Control System",
+  "description": "A robust management platform for RISPs and managed Wi-Fi operators to handle subscriber authentication, real-time bandwidth enforcement (QoS), and network monitoring.",
+  "requestFramePermissions": []
+}
